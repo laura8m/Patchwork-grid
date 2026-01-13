@@ -1,0 +1,21 @@
+[1.030s] Invoking command in '/home/insia/lidar_ws/src/lidar_cone_filter': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/insia/lidar_ws/build/lidar_cone_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_cone_filter build --build-base /home/insia/lidar_ws/build/lidar_cone_filter/build install --record /home/insia/lidar_ws/build/lidar_cone_filter/install.log --single-version-externally-managed install_data
+[1.303s] running egg_info
+[1.325s] writing ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/PKG-INFO
+[1.328s] writing dependency_links to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/dependency_links.txt
+[1.329s] writing entry points to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/entry_points.txt
+[1.329s] writing requirements to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/requires.txt
+[1.329s] writing top-level names to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/top_level.txt
+[1.374s] reading manifest file '../../build/lidar_cone_filter/lidar_cone_filter.egg-info/SOURCES.txt'
+[1.375s] writing manifest file '../../build/lidar_cone_filter/lidar_cone_filter.egg-info/SOURCES.txt'
+[1.375s] running build
+[1.375s] running build_py
+[1.376s] running install
+[1.381s] running install_lib
+[1.405s] running install_data
+[1.405s] running install_egg_info
+[1.429s] removing '/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter-0.0.0-py3.12.egg-info' (and everything under it)
+[1.429s] Copying ../../build/lidar_cone_filter/lidar_cone_filter.egg-info to /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter-0.0.0-py3.12.egg-info
+[1.430s] running install_scripts
+[1.578s] Installing cone_filter_node script to /home/insia/lidar_ws/install/lidar_cone_filter/lib/lidar_cone_filter
+[1.581s] writing list of installed files to '/home/insia/lidar_ws/build/lidar_cone_filter/install.log'
+[1.603s] Invoked command in '/home/insia/lidar_ws/src/lidar_cone_filter' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/insia/lidar_ws/build/lidar_cone_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_cone_filter build --build-base /home/insia/lidar_ws/build/lidar_cone_filter/build install --record /home/insia/lidar_ws/build/lidar_cone_filter/install.log --single-version-externally-managed install_data

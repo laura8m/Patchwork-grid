@@ -1,0 +1,264 @@
+[0.222s] Invoking command in '/home/insia/lidar_ws/build/patchworkpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/insia/lidar_ws/src/patchwork-plusplus/ros -DCMAKE_INSTALL_PREFIX=/home/insia/lidar_ws/install/patchworkpp
+[0.287s] -- The CXX compiler identification is GNU 13.3.0
+[0.303s] -- Detecting CXX compiler ABI info
+[0.401s] -- Detecting CXX compiler ABI info - done
+[0.409s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.410s] -- Detecting CXX compile features
+[0.410s] -- Detecting CXX compile features - done
+[0.458s] -- The C compiler identification is GNU 13.3.0
+[0.473s] -- Detecting C compiler ABI info
+[0.560s] -- Detecting C compiler ABI info - done
+[0.572s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.573s] -- Detecting C compile features
+[0.573s] -- Detecting C compile features - done
+[1.508s] -- Performing Test EIGEN_COMPILER_SUPPORT_CPP11
+[1.600s] -- Performing Test EIGEN_COMPILER_SUPPORT_CPP11 - Success
+[1.600s] -- Performing Test COMPILER_SUPPORT_std=cpp03
+[1.691s] -- Performing Test COMPILER_SUPPORT_std=cpp03 - Success
+[1.691s] -- Performing Test standard_math_library_linked_to_automatically
+[1.819s] -- Performing Test standard_math_library_linked_to_automatically - Success
+[1.819s] -- Standard libraries to link to explicitly: none
+[1.819s] -- Performing Test COMPILER_SUPPORT_WERROR
+[1.910s] -- Performing Test COMPILER_SUPPORT_WERROR - Success
+[1.910s] -- Performing Test COMPILER_SUPPORT_pedantic
+[2.000s] -- Performing Test COMPILER_SUPPORT_pedantic - Success
+[2.001s] -- Performing Test COMPILER_SUPPORT_Wall
+[2.091s] -- Performing Test COMPILER_SUPPORT_Wall - Success
+[2.091s] -- Performing Test COMPILER_SUPPORT_Wextra
+[2.182s] -- Performing Test COMPILER_SUPPORT_Wextra - Success
+[2.183s] -- Performing Test COMPILER_SUPPORT_Wundef
+[2.273s] -- Performing Test COMPILER_SUPPORT_Wundef - Success
+[2.273s] -- Performing Test COMPILER_SUPPORT_Wcastalign
+[2.364s] -- Performing Test COMPILER_SUPPORT_Wcastalign - Success
+[2.365s] -- Performing Test COMPILER_SUPPORT_Wcharsubscripts
+[2.456s] -- Performing Test COMPILER_SUPPORT_Wcharsubscripts - Success
+[2.456s] -- Performing Test COMPILER_SUPPORT_Wnonvirtualdtor
+[2.547s] -- Performing Test COMPILER_SUPPORT_Wnonvirtualdtor - Success
+[2.548s] -- Performing Test COMPILER_SUPPORT_Wunusedlocaltypedefs
+[2.639s] -- Performing Test COMPILER_SUPPORT_Wunusedlocaltypedefs - Success
+[2.639s] -- Performing Test COMPILER_SUPPORT_Wpointerarith
+[2.730s] -- Performing Test COMPILER_SUPPORT_Wpointerarith - Success
+[2.731s] -- Performing Test COMPILER_SUPPORT_Wwritestrings
+[2.821s] -- Performing Test COMPILER_SUPPORT_Wwritestrings - Success
+[2.822s] -- Performing Test COMPILER_SUPPORT_Wformatsecurity
+[2.912s] -- Performing Test COMPILER_SUPPORT_Wformatsecurity - Success
+[2.913s] -- Performing Test COMPILER_SUPPORT_Wshorten64to32
+[2.955s] -- Performing Test COMPILER_SUPPORT_Wshorten64to32 - Failed
+[2.956s] -- Performing Test COMPILER_SUPPORT_Wlogicalop
+[3.046s] -- Performing Test COMPILER_SUPPORT_Wlogicalop - Success
+[3.047s] -- Performing Test COMPILER_SUPPORT_Wenumconversion
+[3.138s] -- Performing Test COMPILER_SUPPORT_Wenumconversion - Success
+[3.139s] -- Performing Test COMPILER_SUPPORT_Wcpp11extensions
+[3.230s] -- Performing Test COMPILER_SUPPORT_Wcpp11extensions - Success
+[3.231s] -- Performing Test COMPILER_SUPPORT_Wdoublepromotion
+[3.322s] -- Performing Test COMPILER_SUPPORT_Wdoublepromotion - Success
+[3.322s] -- Performing Test COMPILER_SUPPORT_Wshadow
+[3.414s] -- Performing Test COMPILER_SUPPORT_Wshadow - Success
+[3.414s] -- Performing Test COMPILER_SUPPORT_Wnopsabi
+[3.505s] -- Performing Test COMPILER_SUPPORT_Wnopsabi - Success
+[3.506s] -- Performing Test COMPILER_SUPPORT_Wnovariadicmacros
+[3.596s] -- Performing Test COMPILER_SUPPORT_Wnovariadicmacros - Success
+[3.597s] -- Performing Test COMPILER_SUPPORT_Wnolonglong
+[3.692s] -- Performing Test COMPILER_SUPPORT_Wnolonglong - Success
+[3.692s] -- Performing Test COMPILER_SUPPORT_fnochecknew
+[3.789s] -- Performing Test COMPILER_SUPPORT_fnochecknew - Success
+[3.790s] -- Performing Test COMPILER_SUPPORT_fnocommon
+[3.880s] -- Performing Test COMPILER_SUPPORT_fnocommon - Success
+[3.881s] -- Performing Test COMPILER_SUPPORT_fstrictaliasing
+[3.974s] -- Performing Test COMPILER_SUPPORT_fstrictaliasing - Success
+[3.975s] -- Performing Test COMPILER_SUPPORT_wd981
+[4.012s] -- Performing Test COMPILER_SUPPORT_wd981 - Failed
+[4.012s] -- Performing Test COMPILER_SUPPORT_wd2304
+[4.049s] -- Performing Test COMPILER_SUPPORT_wd2304 - Failed
+[4.050s] -- Performing Test COMPILER_SUPPORT_STRICTANSI
+[4.089s] -- Performing Test COMPILER_SUPPORT_STRICTANSI - Failed
+[4.090s] -- Performing Test COMPILER_SUPPORT_Qunusedarguments
+[4.135s] -- Performing Test COMPILER_SUPPORT_Qunusedarguments - Failed
+[4.136s] -- Performing Test COMPILER_SUPPORT_ansi
+[4.234s] -- Performing Test COMPILER_SUPPORT_ansi - Success
+[4.234s] -- Performing Test COMPILER_SUPPORT_OPENMP
+[4.328s] -- Performing Test COMPILER_SUPPORT_OPENMP - Success
+[4.338s] -- Looking for a Fortran compiler
+[4.549s] -- Looking for a Fortran compiler - /usr/bin/f95
+[4.609s] -- The Fortran compiler identification is GNU 13.3.0
+[4.629s] -- Detecting Fortran compiler ABI info
+[4.732s] -- Detecting Fortran compiler ABI info - done
+[4.741s] -- Check for working Fortran compiler: /usr/bin/f95 - skipped
+[4.764s] -- Found CHOLMOD: /usr/include/suitesparse  
+[4.769s] -- Found UMFPACK: /usr/include/suitesparse  
+[4.773s] -- Found KLU: /usr/include/suitesparse  
+[4.792s] -- Performing Test SUPERLU_HAS_GLOBAL_MEM_USAGE_T
+[4.896s] -- Performing Test SUPERLU_HAS_GLOBAL_MEM_USAGE_T - Success
+[4.897s] -- Performing Test SUPERLU_HAS_CLEAN_ENUMS
+[4.989s] -- Performing Test SUPERLU_HAS_CLEAN_ENUMS - Success
+[4.989s] -- Performing Test SUPERLU_HAS_GLOBALLU_T
+[5.093s] -- Performing Test SUPERLU_HAS_GLOBALLU_T - Success
+[5.095s] -- Found SuperLU: /usr/include/superlu (found suitable version "5.0", minimum required is "4.0") 
+[5.192s] -- Checking for one of the modules 'hwloc'
+[5.237s] -- Performing Test HAVE_HWLOC_PARENT_MEMBER
+[5.337s] -- Performing Test HAVE_HWLOC_PARENT_MEMBER - Success
+[5.337s] -- Performing Test HAVE_HWLOC_CACHE_ATTR
+[5.435s] -- Performing Test HAVE_HWLOC_CACHE_ATTR - Success
+[5.435s] -- Performing Test HAVE_HWLOC_OBJ_PU
+[5.536s] -- Performing Test HAVE_HWLOC_OBJ_PU - Success
+[5.536s] -- Looking for hwloc_bitmap_free in hwloc
+[5.621s] -- Looking for hwloc_bitmap_free in hwloc - found
+[5.658s] -- Looking for Fortran sgemm
+[5.755s] -- Looking for Fortran sgemm - found
+[5.763s] -- Performing Test SCOTCH_Num_4
+[5.806s] -- Performing Test SCOTCH_Num_4 - Failed
+[5.807s] -- Performing Test SCOTCH_Num_8
+[5.849s] -- Performing Test SCOTCH_Num_8 - Failed
+[5.851s] -- A version of Pastix has been found but pastix_nompi.h does not exist in the include directory. Because Eigen tests require a version without MPI, we disable the Pastix backend.
+[5.855s] -- Found SPQR: /usr/include/suitesparse  
+[5.867s] -- Found unsuitable Qt version "5.15.13" from /usr/bin/qmake
+[6.065s] -- Performing Test COMPILER_SUPPORT_FASTMATH
+[6.158s] -- Performing Test COMPILER_SUPPORT_FASTMATH - Success
+[6.180s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.53.0")  
+[6.259s] -- The Fortran compiler identification is GNU 13.3.0
+[6.276s] -- Found Threads: TRUE  
+[6.277s] -- Could NOT find GoogleHash (missing: GOOGLEHASH_INCLUDES GOOGLEHASH_COMPILE) 
+[6.281s] -- Could NOT find Adolc (missing: ADOLC_INCLUDES ADOLC_LIBRARIES) 
+[6.302s] -- Could NOT find MPFR (missing: MPFR_INCLUDES MPFR_LIBRARIES MPFR_VERSION_OK) (Required is at least version "1.0.0")
+[6.308s] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+[6.337s] -- Could NOT find FFTW (missing: FFTW_INCLUDES FFTW_LIBRARIES) 
+[6.353s] [33mCMake Warning (dev) at /home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/test/CMakeLists.txt:293 (find_package):
+[6.353s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[6.353s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[6.353s]   set the policy and suppress this warning.
+[6.353s] 
+[6.353s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[6.353s] [0m
+[6.357s] [0mCUDA_TOOLKIT_ROOT_DIR not found or specified[0m
+[6.368s] -- Could NOT find CUDA (missing: CUDA_TOOLKIT_ROOT_DIR CUDA_NVCC_EXECUTABLE CUDA_INCLUDE_DIRS CUDA_CUDART_LIBRARY) (Required is at least version "7.0")
+[6.380s] -- Found unsuitable Qt version "5.15.13" from /usr/bin/qmake
+[6.380s] -- Qt4 not found, so disabling the mandelbrot and opengl demos
+[6.403s] -- A version of Pastix has been found but pastix_nompi.h does not exist in the include directory. Because Eigen tests require a version without MPI, we disable the Pastix backend.
+[6.406s] -- ************************************************************
+[6.406s] -- ***    Eigen's unit tests configuration summary          ***
+[6.406s] -- ************************************************************
+[6.406s] -- 
+[6.406s] -- Build type:        Release
+[6.406s] -- Build site:        serverSimca
+[6.407s] -- Build string:      linux-6.14.0-36-generic-_-13.3.0-sse2-64bit
+[6.407s] -- Enabled backends:  CHOLMOD,  UMFPACK,  KLU,  SuperLU,  SPQR,  Boost.Multiprecision, 
+[6.407s] -- Disabled backends: PaStiX,  METIS,  Qt4 support,  GoogleHash,  Adolc,  MPFR C++,  fftw,  OpenGL, 
+[6.407s] -- Default order:     Column-major
+[6.407s] -- Maximal matrix/vector size: 320
+[6.407s] -- SSE2:              Using architecture defaults
+[6.407s] -- SSE3:              Using architecture defaults
+[6.407s] -- SSSE3:             Using architecture defaults
+[6.407s] -- SSE4.1:            Using architecture defaults
+[6.407s] -- SSE4.2:            Using architecture defaults
+[6.407s] -- AVX:               Using architecture defaults
+[6.407s] -- AVX2:              Using architecture defaults
+[6.407s] -- FMA:               Using architecture defaults
+[6.407s] -- AVX512:            Using architecture defaults
+[6.407s] -- AVX512DQ:          Using architecture defaults
+[6.407s] -- Altivec:           Using architecture defaults
+[6.408s] -- VSX:               Using architecture defaults
+[6.408s] -- MIPS MSA:          Using architecture defaults
+[6.408s] -- ARM NEON:          Using architecture defaults
+[6.408s] -- ARMv8 NEON:        Using architecture defaults
+[6.408s] -- S390X ZVECTOR:     Using architecture defaults
+[6.408s] -- C++11:             OFF
+[6.408s] -- SYCL:              OFF
+[6.408s] -- CUDA:              OFF
+[6.408s] -- HIP:               OFF
+[6.408s] -- 
+[6.409s] CXX:               /usr/bin/c++
+[6.409s]  CXX_VERSION:       c++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+[6.409s]  CXX_FLAGS:           -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Wc++11-extensions -Wdouble-promotion -Wshadow -Wno-psabi -Wno-variadic-macros -Wno-long-long -fno-check-new -fno-common -fstrict-aliasing -ansi
+[6.409s]  Sparse lib flags:   ;/usr/lib/x86_64-linux-gnu/libcholmod.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libcamd.so;/usr/lib/x86_64-linux-gnu/libccolamd.so;eigen_blas;eigen_lapack;/usr/lib/x86_64-linux-gnu/libumfpack.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libcholmod.so;eigen_blas;/usr/lib/x86_64-linux-gnu/libklu.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libbtf.so;eigen_blas;/usr/lib/x86_64-linux-gnu/libsuperlu.so;eigen_blas;/usr/lib/x86_64-linux-gnu/libspqr.so;/usr/lib/x86_64-linux-gnu/libcholmod.so;/usr/lib/x86_64-linux-gnu/libcholmod.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libcamd.so;/usr/lib/x86_64-linux-gnu/libccolamd.so;eigen_lapack;eigen_blas
+[6.409s] 
+[6.409s] -- ************************************************************
+[6.409s] -- 
+[6.409s] -- Configured Eigen 3.4.0
+[6.409s] -- 
+[6.409s] -- Available targets (use: make TARGET):
+[6.409s] -- ---------+--------------------------------------------------------------
+[6.409s] -- Target   |   Description
+[6.409s] -- ---------+--------------------------------------------------------------
+[6.409s] -- install  | Install Eigen. Headers will be installed to:
+[6.409s] --          |     <CMAKE_INSTALL_PREFIX>/<INCLUDE_INSTALL_DIR>
+[6.409s] --          |   Using the following values:
+[6.409s] --          |     CMAKE_INSTALL_PREFIX: /home/insia/lidar_ws/install/patchworkpp
+[6.410s] --          |     INCLUDE_INSTALL_DIR:  include/eigen3
+[6.410s] --          |   Change the install location of Eigen headers using:
+[6.410s] --          |     cmake . -DCMAKE_INSTALL_PREFIX=yourprefix
+[6.410s] --          |   Or:
+[6.410s] --          |     cmake . -DINCLUDE_INSTALL_DIR=yourdir
+[6.410s] -- doc      | Generate the API documentation, requires Doxygen & LaTeX
+[6.410s] -- check    | Build and run the unit-tests. Read this page:
+[6.410s] --          |   http://eigen.tuxfamily.org/index.php?title=Tests
+[6.410s] -- blas     | Build BLAS library (not the same thing as Eigen)
+[6.410s] -- uninstall| Remove files installed by the install target
+[6.410s] -- ---------+--------------------------------------------------------------
+[6.410s] -- 
+[6.411s] [0mParent project name: patchworkpp[0m
+[6.416s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[6.576s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[6.701s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[6.753s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[6.773s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[6.795s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.820s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.922s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[6.985s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[6.990s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[7.091s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[7.110s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[7.135s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.220s] -- Found rclcpp_components: 28.1.11 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[7.267s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[7.294s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[7.486s] -- Configuring done (7.3s)
+[8.712s] -- Generating done (1.1s)
+[9.061s] -- Build files have been written to: /home/insia/lidar_ws/build/patchworkpp
+[9.105s] Invoked command in '/home/insia/lidar_ws/build/patchworkpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/insia/lidar_ws/src/patchwork-plusplus/ros -DCMAKE_INSTALL_PREFIX=/home/insia/lidar_ws/install/patchworkpp
+[9.107s] Invoking command in '/home/insia/lidar_ws/build/patchworkpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/insia/lidar_ws/build/patchworkpp -- -j8 -l8
+[9.297s] [  0%] [32mBuilding CXX object CMakeFiles/patchworkpp_node.dir/rclcpp_components/node_main_patchworkpp_node.cpp.o[0m
+[9.297s] [  0%] [32mBuilding CXX object patchworkpp_cpp/patchworkpp/CMakeFiles/ground_seg_cores.dir/src/patchworkpp.cpp.o[0m
+[12.297s] [  0%] [32m[1mLinking CXX executable patchworkpp_node[0m
+[12.415s] [  0%] Built target patchworkpp_node
+[21.384s] [100%] [32m[1mLinking CXX static library libground_seg_cores.a[0m
+[21.421s] [100%] Built target ground_seg_cores
+[21.443s] [100%] [32mBuilding CXX object CMakeFiles/gseg_component.dir/src/GroundSegmentationServer.cpp.o[0m
+[35.708s] [100%] [32m[1mLinking CXX shared library libgseg_component.so[0m
+[35.879s] [100%] Built target gseg_component
+[35.891s] Invoked command in '/home/insia/lidar_ws/build/patchworkpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/insia/lidar_ws/build/patchworkpp -- -j8 -l8
+[35.912s] Invoking command in '/home/insia/lidar_ws/build/patchworkpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/insia/lidar_ws/build/patchworkpp
+[35.920s] -- Install configuration: "Release"
+[35.920s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/include
+[35.921s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/include/patchwork
+[35.921s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/include/patchwork/patchworkpp.h
+[35.921s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/libground_seg_cores.a
+[35.921s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppConfig.cmake
+[35.921s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppConfig-release.cmake
+[35.921s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppTargets.cmake
+[35.922s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppTargets-release.cmake
+[35.922s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/patchworkpp/patchworkpp_node
+[35.922s] -- Set non-toolchain portion of runtime path of "/home/insia/lidar_ws/install/patchworkpp/lib/patchworkpp/patchworkpp_node" to ""
+[35.922s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/libgseg_component.so
+[35.924s] -- Set non-toolchain portion of runtime path of "/home/insia/lidar_ws/install/patchworkpp/lib/libgseg_component.so" to ""
+[35.924s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//launch
+[35.924s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//launch/patchworkpp.launch.py
+[35.924s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//rviz
+[35.924s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//rviz/patchworkpp.rviz
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/package_run_dependencies/patchworkpp
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/parent_prefix_path/patchworkpp
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/ament_prefix_path.sh
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/ament_prefix_path.dsv
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/path.sh
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/path.dsv
+[35.925s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.bash
+[35.926s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.sh
+[35.926s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.zsh
+[35.926s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.dsv
+[35.926s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/package.dsv
+[35.926s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/packages/patchworkpp
+[35.926s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/rclcpp_components/patchworkpp
+[35.927s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/cmake/patchworkppConfig.cmake
+[35.927s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/cmake/patchworkppConfig-version.cmake
+[35.927s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/package.xml
+[35.929s] Invoked command in '/home/insia/lidar_ws/build/patchworkpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/insia/lidar_ws/build/patchworkpp

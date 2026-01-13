@@ -1,0 +1,79 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 25,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Devel",
+			"destination" : "include/eigen3/unsupported/Eigen",
+			"paths" : 
+			[
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/AdolcForward",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/AlignedVector3",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/ArpackSupport",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/AutoDiff",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/BVH",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/EulerAngles",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/FFT",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/IterativeSolvers",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/KroneckerProduct",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/LevenbergMarquardt",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/MatrixFunctions",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/MoreVectorization",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/MPRealSupport",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/NonLinearOptimization",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/NumericalDiff",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/OpenGLSupport",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/Polynomials",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/Skyline",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/SparseExtra",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/SpecialFunctions",
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/Splines"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Devel",
+			"destination" : "include/eigen3/unsupported/Eigen",
+			"paths" : 
+			[
+				"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen/src"
+			],
+			"type" : "directory"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/eigen-build/unsupported/Eigen",
+		"source" : "/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/Eigen"
+	}
+}

@@ -1,0 +1,38 @@
+[0.229s] Invoking command in '/home/insia/lidar_ws/build/patchworkpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/insia/lidar_ws/build/patchworkpp -- -j8 -l8
+[0.421s] [100%] Built target ground_seg_cores
+[0.425s] [100%] Built target patchworkpp_node
+[0.453s] [100%] Built target gseg_component
+[0.465s] Invoked command in '/home/insia/lidar_ws/build/patchworkpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/insia/lidar_ws/build/patchworkpp -- -j8 -l8
+[0.480s] Invoking command in '/home/insia/lidar_ws/build/patchworkpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/insia/lidar_ws/build/patchworkpp
+[0.489s] -- Install configuration: "Release"
+[0.489s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/include
+[0.489s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/include/patchwork
+[0.489s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/include/patchwork/patchworkpp.h
+[0.489s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/libground_seg_cores.a
+[0.490s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppConfig.cmake
+[0.490s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppConfig-release.cmake
+[0.490s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppTargets.cmake
+[0.490s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppTargets-release.cmake
+[0.490s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/patchworkpp/patchworkpp_node
+[0.491s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/lib/libgseg_component.so
+[0.491s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//launch
+[0.491s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//launch/patchworkpp.launch.py
+[0.491s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//rviz
+[0.491s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//rviz/patchworkpp.rviz
+[0.491s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/package_run_dependencies/patchworkpp
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/parent_prefix_path/patchworkpp
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/ament_prefix_path.sh
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/ament_prefix_path.dsv
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/path.sh
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/path.dsv
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.bash
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.sh
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.zsh
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.dsv
+[0.492s] -- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/package.dsv
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/packages/patchworkpp
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/rclcpp_components/patchworkpp
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/cmake/patchworkppConfig.cmake
+[0.492s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/cmake/patchworkppConfig-version.cmake
+[0.493s] -- Up-to-date: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/package.xml
+[0.495s] Invoked command in '/home/insia/lidar_ws/build/patchworkpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insia/lidar_ws/install/lidar_cone_filter:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/insia/lidar_ws/build/patchworkpp

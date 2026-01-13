@@ -1,0 +1,9 @@
+[33mCMake Warning (dev) at /home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/test/CMakeLists.txt:293 (find_package):
+  Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+  --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[0mCUDA_TOOLKIT_ROOT_DIR not found or specified[0m
+[0mParent project name: patchworkpp[0m

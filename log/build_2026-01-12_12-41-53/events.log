@@ -1,0 +1,670 @@
+[0.000000] (-) TimerEvent: {}
+[0.000095] (lidar_cone_filter) JobQueued: {'identifier': 'lidar_cone_filter', 'dependencies': OrderedDict()}
+[0.000122] (patchworkpp) JobQueued: {'identifier': 'patchworkpp', 'dependencies': OrderedDict()}
+[0.000140] (lidar_cone_filter) JobStarted: {'identifier': 'lidar_cone_filter'}
+[0.006966] (patchworkpp) JobStarted: {'identifier': 'patchworkpp'}
+[0.099438] (-) TimerEvent: {}
+[0.199659] (-) TimerEvent: {}
+[0.227742] (patchworkpp) JobProgress: {'identifier': 'patchworkpp', 'progress': 'cmake'}
+[0.228168] (patchworkpp) Command: {'cmd': ['/usr/bin/cmake', '/home/insia/lidar_ws/src/patchwork-plusplus/ros', '-DCMAKE_INSTALL_PREFIX=/home/insia/lidar_ws/install/patchworkpp'], 'cwd': '/home/insia/lidar_ws/build/patchworkpp', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'insia', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/insia/lidar_ws/install/patchworkpp/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/insia', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3001', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/insia/lidar_ws/install:/home/insia/mutt_ws/Simulador_Gazebo/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'insia', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'insia', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/insia/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/insia/.local/bin:/home/insia/.local/bin', 'SESSION_MANAGER': 'local/serverSimca:@/tmp/.ICE-unix/2933,unix/serverSimca:/tmp/.ICE-unix/2933', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/71e0d73e_0763_466d_8ecd_ff5939eb4db7', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.113', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '4', 'AMENT_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/insia/lidar_ws/build/patchworkpp', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/insia/lidar_ws/build/lidar_cone_filter:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:/home/insia/mutt_ws/Simulador_Gazebo/build/mutt_robot:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy'}), 'shell': False}
+[0.293829] (patchworkpp) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.299754] (-) TimerEvent: {}
+[0.310121] (patchworkpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399867] (-) TimerEvent: {}
+[0.407837] (patchworkpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.416584] (patchworkpp) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.416866] (patchworkpp) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.417290] (patchworkpp) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.464594] (patchworkpp) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.480236] (patchworkpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.499986] (-) TimerEvent: {}
+[0.567588] (patchworkpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.579550] (patchworkpp) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.579875] (patchworkpp) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.580221] (patchworkpp) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.600097] (-) TimerEvent: {}
+[0.700309] (-) TimerEvent: {}
+[0.800526] (-) TimerEvent: {}
+[0.875267] (lidar_cone_filter) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/lidar_cone_filter', 'build', '--build-base', '/home/insia/lidar_ws/build/lidar_cone_filter/build', 'install', '--record', '/home/insia/lidar_ws/build/lidar_cone_filter/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/insia/lidar_ws/src/lidar_cone_filter', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'insia', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/insia/lidar_ws/install/patchworkpp/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/insia', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3001', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/insia/lidar_ws/install:/home/insia/mutt_ws/Simulador_Gazebo/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'insia', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'insia', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/insia/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/insia/.local/bin:/home/insia/.local/bin', 'SESSION_MANAGER': 'local/serverSimca:@/tmp/.ICE-unix/2933,unix/serverSimca:/tmp/.ICE-unix/2933', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/71e0d73e_0763_466d_8ecd_ff5939eb4db7', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.113', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '4', 'AMENT_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/insia/lidar_ws/build/lidar_cone_filter', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/insia/lidar_ws/build/lidar_cone_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:/home/insia/lidar_ws/build/lidar_cone_filter:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:/home/insia/mutt_ws/Simulador_Gazebo/build/mutt_robot:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[0.900638] (-) TimerEvent: {}
+[1.000851] (-) TimerEvent: {}
+[1.101035] (-) TimerEvent: {}
+[1.161929] (lidar_cone_filter) StdoutLine: {'line': b'running egg_info\n'}
+[1.162239] (lidar_cone_filter) StdoutLine: {'line': b'creating ../../build/lidar_cone_filter/lidar_cone_filter.egg-info\n'}
+[1.185900] (lidar_cone_filter) StdoutLine: {'line': b'writing ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/PKG-INFO\n'}
+[1.186122] (lidar_cone_filter) StdoutLine: {'line': b'writing dependency_links to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/dependency_links.txt\n'}
+[1.186277] (lidar_cone_filter) StdoutLine: {'line': b'writing entry points to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/entry_points.txt\n'}
+[1.186447] (lidar_cone_filter) StdoutLine: {'line': b'writing requirements to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/requires.txt\n'}
+[1.186557] (lidar_cone_filter) StdoutLine: {'line': b'writing top-level names to ../../build/lidar_cone_filter/lidar_cone_filter.egg-info/top_level.txt\n'}
+[1.186708] (lidar_cone_filter) StdoutLine: {'line': b"writing manifest file '../../build/lidar_cone_filter/lidar_cone_filter.egg-info/SOURCES.txt'\n"}
+[1.201132] (-) TimerEvent: {}
+[1.234268] (lidar_cone_filter) StdoutLine: {'line': b"reading manifest file '../../build/lidar_cone_filter/lidar_cone_filter.egg-info/SOURCES.txt'\n"}
+[1.234814] (lidar_cone_filter) StdoutLine: {'line': b"writing manifest file '../../build/lidar_cone_filter/lidar_cone_filter.egg-info/SOURCES.txt'\n"}
+[1.234987] (lidar_cone_filter) StdoutLine: {'line': b'running build\n'}
+[1.235096] (lidar_cone_filter) StdoutLine: {'line': b'running build_py\n'}
+[1.235262] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/build/lidar_cone_filter/build\n'}
+[1.235365] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/build/lidar_cone_filter/build/lib\n'}
+[1.235461] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/build/lidar_cone_filter/build/lib/lidar_cone_filter\n'}
+[1.235556] (lidar_cone_filter) StdoutLine: {'line': b'copying lidar_cone_filter/__init__.py -> /home/insia/lidar_ws/build/lidar_cone_filter/build/lib/lidar_cone_filter\n'}
+[1.237876] (lidar_cone_filter) StdoutLine: {'line': b'copying lidar_cone_filter/cone_filter_node.py -> /home/insia/lidar_ws/build/lidar_cone_filter/build/lib/lidar_cone_filter\n'}
+[1.238105] (lidar_cone_filter) StdoutLine: {'line': b'running install\n'}
+[1.243708] (lidar_cone_filter) StdoutLine: {'line': b'running install_lib\n'}
+[1.267688] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter\n'}
+[1.267897] (lidar_cone_filter) StdoutLine: {'line': b'copying /home/insia/lidar_ws/build/lidar_cone_filter/build/lib/lidar_cone_filter/__init__.py -> /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter\n'}
+[1.268048] (lidar_cone_filter) StdoutLine: {'line': b'copying /home/insia/lidar_ws/build/lidar_cone_filter/build/lib/lidar_cone_filter/cone_filter_node.py -> /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter\n'}
+[1.268530] (lidar_cone_filter) StdoutLine: {'line': b'byte-compiling /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter/__init__.py to __init__.cpython-312.pyc\n'}
+[1.268776] (lidar_cone_filter) StdoutLine: {'line': b'byte-compiling /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter/cone_filter_node.py to cone_filter_node.cpython-312.pyc\n'}
+[1.269725] (lidar_cone_filter) StdoutLine: {'line': b'running install_data\n'}
+[1.269874] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/install/lidar_cone_filter/share/ament_index\n'}
+[1.270013] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/install/lidar_cone_filter/share/ament_index/resource_index\n'}
+[1.270160] (lidar_cone_filter) StdoutLine: {'line': b'creating /home/insia/lidar_ws/install/lidar_cone_filter/share/ament_index/resource_index/packages\n'}
+[1.270269] (lidar_cone_filter) StdoutLine: {'line': b'copying resource/lidar_cone_filter -> /home/insia/lidar_ws/install/lidar_cone_filter/share/ament_index/resource_index/packages\n'}
+[1.270401] (lidar_cone_filter) StdoutLine: {'line': b'copying package.xml -> /home/insia/lidar_ws/install/lidar_cone_filter/share/lidar_cone_filter\n'}
+[1.270534] (lidar_cone_filter) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.297783] (lidar_cone_filter) StdoutLine: {'line': b'Copying ../../build/lidar_cone_filter/lidar_cone_filter.egg-info to /home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages/lidar_cone_filter-0.0.0-py3.12.egg-info\n'}
+[1.298542] (lidar_cone_filter) StdoutLine: {'line': b'running install_scripts\n'}
+[1.301200] (-) TimerEvent: {}
+[1.401415] (-) TimerEvent: {}
+[1.455691] (lidar_cone_filter) StdoutLine: {'line': b'Installing cone_filter_node script to /home/insia/lidar_ws/install/lidar_cone_filter/lib/lidar_cone_filter\n'}
+[1.455969] (lidar_cone_filter) StdoutLine: {'line': b"writing list of installed files to '/home/insia/lidar_ws/build/lidar_cone_filter/install.log'\n"}
+[1.482397] (lidar_cone_filter) CommandEnded: {'returncode': 0}
+[1.490312] (lidar_cone_filter) JobEnded: {'identifier': 'lidar_cone_filter', 'rc': 0}
+[1.501537] (-) TimerEvent: {}
+[1.514643] (patchworkpp) StdoutLine: {'line': b'-- Performing Test EIGEN_COMPILER_SUPPORT_CPP11\n'}
+[1.601666] (-) TimerEvent: {}
+[1.606892] (patchworkpp) StdoutLine: {'line': b'-- Performing Test EIGEN_COMPILER_SUPPORT_CPP11 - Success\n'}
+[1.607529] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_std=cpp03\n'}
+[1.697807] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_std=cpp03 - Success\n'}
+[1.698218] (patchworkpp) StdoutLine: {'line': b'-- Performing Test standard_math_library_linked_to_automatically\n'}
+[1.701729] (-) TimerEvent: {}
+[1.801931] (-) TimerEvent: {}
+[1.825673] (patchworkpp) StdoutLine: {'line': b'-- Performing Test standard_math_library_linked_to_automatically - Success\n'}
+[1.825904] (patchworkpp) StdoutLine: {'line': b'-- Standard libraries to link to explicitly: none\n'}
+[1.826561] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_WERROR\n'}
+[1.902049] (-) TimerEvent: {}
+[1.916632] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_WERROR - Success\n'}
+[1.917313] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_pedantic\n'}
+[2.002169] (-) TimerEvent: {}
+[2.007272] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_pedantic - Success\n'}
+[2.007913] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wall\n'}
+[2.097894] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wall - Success\n'}
+[2.098503] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wextra\n'}
+[2.102269] (-) TimerEvent: {}
+[2.189090] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wextra - Success\n'}
+[2.189695] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wundef\n'}
+[2.202370] (-) TimerEvent: {}
+[2.279626] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wundef - Success\n'}
+[2.280261] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wcastalign\n'}
+[2.302484] (-) TimerEvent: {}
+[2.370923] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wcastalign - Success\n'}
+[2.372215] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wcharsubscripts\n'}
+[2.402600] (-) TimerEvent: {}
+[2.462692] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wcharsubscripts - Success\n'}
+[2.463353] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnonvirtualdtor\n'}
+[2.502701] (-) TimerEvent: {}
+[2.554016] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnonvirtualdtor - Success\n'}
+[2.554950] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wunusedlocaltypedefs\n'}
+[2.602786] (-) TimerEvent: {}
+[2.645587] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wunusedlocaltypedefs - Success\n'}
+[2.646317] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wpointerarith\n'}
+[2.702877] (-) TimerEvent: {}
+[2.737197] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wpointerarith - Success\n'}
+[2.737913] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wwritestrings\n'}
+[2.802994] (-) TimerEvent: {}
+[2.828449] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wwritestrings - Success\n'}
+[2.829177] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wformatsecurity\n'}
+[2.903114] (-) TimerEvent: {}
+[2.919136] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wformatsecurity - Success\n'}
+[2.919791] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wshorten64to32\n'}
+[2.962370] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wshorten64to32 - Failed\n'}
+[2.963035] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wlogicalop\n'}
+[3.003234] (-) TimerEvent: {}
+[3.053248] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wlogicalop - Success\n'}
+[3.053906] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wenumconversion\n'}
+[3.103355] (-) TimerEvent: {}
+[3.144952] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wenumconversion - Success\n'}
+[3.145633] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wcpp11extensions\n'}
+[3.203471] (-) TimerEvent: {}
+[3.236925] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wcpp11extensions - Success\n'}
+[3.238180] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wdoublepromotion\n'}
+[3.303572] (-) TimerEvent: {}
+[3.328855] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wdoublepromotion - Success\n'}
+[3.329512] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wshadow\n'}
+[3.403700] (-) TimerEvent: {}
+[3.420915] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wshadow - Success\n'}
+[3.421572] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnopsabi\n'}
+[3.503800] (-) TimerEvent: {}
+[3.512126] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnopsabi - Success\n'}
+[3.512780] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnovariadicmacros\n'}
+[3.603510] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnovariadicmacros - Success\n'}
+[3.603860] (-) TimerEvent: {}
+[3.604127] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnolonglong\n'}
+[3.698873] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Wnolonglong - Success\n'}
+[3.699553] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_fnochecknew\n'}
+[3.703962] (-) TimerEvent: {}
+[3.795876] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_fnochecknew - Success\n'}
+[3.796616] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_fnocommon\n'}
+[3.804058] (-) TimerEvent: {}
+[3.887092] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_fnocommon - Success\n'}
+[3.887697] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_fstrictaliasing\n'}
+[3.904171] (-) TimerEvent: {}
+[3.980934] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_fstrictaliasing - Success\n'}
+[3.981695] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_wd981\n'}
+[4.004287] (-) TimerEvent: {}
+[4.018653] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_wd981 - Failed\n'}
+[4.019380] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_wd2304\n'}
+[4.056386] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_wd2304 - Failed\n'}
+[4.057061] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_STRICTANSI\n'}
+[4.096231] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_STRICTANSI - Failed\n'}
+[4.096959] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Qunusedarguments\n'}
+[4.104390] (-) TimerEvent: {}
+[4.141962] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_Qunusedarguments - Failed\n'}
+[4.142665] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_ansi\n'}
+[4.204490] (-) TimerEvent: {}
+[4.240654] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_ansi - Success\n'}
+[4.241462] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_OPENMP\n'}
+[4.304602] (-) TimerEvent: {}
+[4.334789] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_OPENMP - Success\n'}
+[4.345407] (patchworkpp) StdoutLine: {'line': b'-- Looking for a Fortran compiler\n'}
+[4.404686] (-) TimerEvent: {}
+[4.504916] (-) TimerEvent: {}
+[4.556187] (patchworkpp) StdoutLine: {'line': b'-- Looking for a Fortran compiler - /usr/bin/f95\n'}
+[4.605037] (-) TimerEvent: {}
+[4.615784] (patchworkpp) StdoutLine: {'line': b'-- The Fortran compiler identification is GNU 13.3.0\n'}
+[4.635641] (patchworkpp) StdoutLine: {'line': b'-- Detecting Fortran compiler ABI info\n'}
+[4.705148] (-) TimerEvent: {}
+[4.739236] (patchworkpp) StdoutLine: {'line': b'-- Detecting Fortran compiler ABI info - done\n'}
+[4.748352] (patchworkpp) StdoutLine: {'line': b'-- Check for working Fortran compiler: /usr/bin/f95 - skipped\n'}
+[4.770843] (patchworkpp) StdoutLine: {'line': b'-- Found CHOLMOD: /usr/include/suitesparse  \n'}
+[4.776298] (patchworkpp) StdoutLine: {'line': b'-- Found UMFPACK: /usr/include/suitesparse  \n'}
+[4.779818] (patchworkpp) StdoutLine: {'line': b'-- Found KLU: /usr/include/suitesparse  \n'}
+[4.799073] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SUPERLU_HAS_GLOBAL_MEM_USAGE_T\n'}
+[4.805251] (-) TimerEvent: {}
+[4.903470] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SUPERLU_HAS_GLOBAL_MEM_USAGE_T - Success\n'}
+[4.903675] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SUPERLU_HAS_CLEAN_ENUMS\n'}
+[4.905324] (-) TimerEvent: {}
+[4.996211] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SUPERLU_HAS_CLEAN_ENUMS - Success\n'}
+[4.996392] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SUPERLU_HAS_GLOBALLU_T\n'}
+[5.005406] (-) TimerEvent: {}
+[5.100100] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SUPERLU_HAS_GLOBALLU_T - Success\n'}
+[5.101585] (patchworkpp) StdoutLine: {'line': b'-- Found SuperLU: /usr/include/superlu (found suitable version "5.0", minimum required is "4.0") \n'}
+[5.105507] (-) TimerEvent: {}
+[5.199527] (patchworkpp) StdoutLine: {'line': b"-- Checking for one of the modules 'hwloc'\n"}
+[5.205635] (-) TimerEvent: {}
+[5.244448] (patchworkpp) StdoutLine: {'line': b'-- Performing Test HAVE_HWLOC_PARENT_MEMBER\n'}
+[5.305754] (-) TimerEvent: {}
+[5.343596] (patchworkpp) StdoutLine: {'line': b'-- Performing Test HAVE_HWLOC_PARENT_MEMBER - Success\n'}
+[5.343789] (patchworkpp) StdoutLine: {'line': b'-- Performing Test HAVE_HWLOC_CACHE_ATTR\n'}
+[5.405859] (-) TimerEvent: {}
+[5.441908] (patchworkpp) StdoutLine: {'line': b'-- Performing Test HAVE_HWLOC_CACHE_ATTR - Success\n'}
+[5.442110] (patchworkpp) StdoutLine: {'line': b'-- Performing Test HAVE_HWLOC_OBJ_PU\n'}
+[5.505964] (-) TimerEvent: {}
+[5.543119] (patchworkpp) StdoutLine: {'line': b'-- Performing Test HAVE_HWLOC_OBJ_PU - Success\n'}
+[5.543327] (patchworkpp) StdoutLine: {'line': b'-- Looking for hwloc_bitmap_free in hwloc\n'}
+[5.606121] (-) TimerEvent: {}
+[5.628321] (patchworkpp) StdoutLine: {'line': b'-- Looking for hwloc_bitmap_free in hwloc - found\n'}
+[5.665228] (patchworkpp) StdoutLine: {'line': b'-- Looking for Fortran sgemm\n'}
+[5.706239] (-) TimerEvent: {}
+[5.762098] (patchworkpp) StdoutLine: {'line': b'-- Looking for Fortran sgemm - found\n'}
+[5.770407] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SCOTCH_Num_4\n'}
+[5.806344] (-) TimerEvent: {}
+[5.813512] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SCOTCH_Num_4 - Failed\n'}
+[5.813706] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SCOTCH_Num_8\n'}
+[5.856201] (patchworkpp) StdoutLine: {'line': b'-- Performing Test SCOTCH_Num_8 - Failed\n'}
+[5.857864] (patchworkpp) StdoutLine: {'line': b'-- A version of Pastix has been found but pastix_nompi.h does not exist in the include directory. Because Eigen tests require a version without MPI, we disable the Pastix backend.\n'}
+[5.862392] (patchworkpp) StdoutLine: {'line': b'-- Found SPQR: /usr/include/suitesparse  \n'}
+[5.873770] (patchworkpp) StdoutLine: {'line': b'-- Found unsuitable Qt version "5.15.13" from /usr/bin/qmake\n'}
+[5.906434] (-) TimerEvent: {}
+[6.006646] (-) TimerEvent: {}
+[6.072153] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_FASTMATH\n'}
+[6.106739] (-) TimerEvent: {}
+[6.164765] (patchworkpp) StdoutLine: {'line': b'-- Performing Test COMPILER_SUPPORT_FASTMATH - Success\n'}
+[6.186720] (patchworkpp) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.53.0")  \n'}
+[6.206840] (-) TimerEvent: {}
+[6.266527] (patchworkpp) StdoutLine: {'line': b'-- The Fortran compiler identification is GNU 13.3.0\n'}
+[6.283422] (patchworkpp) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[6.284566] (patchworkpp) StdoutLine: {'line': b'-- Could NOT find GoogleHash (missing: GOOGLEHASH_INCLUDES GOOGLEHASH_COMPILE) \n'}
+[6.288417] (patchworkpp) StdoutLine: {'line': b'-- Could NOT find Adolc (missing: ADOLC_INCLUDES ADOLC_LIBRARIES) \n'}
+[6.306952] (-) TimerEvent: {}
+[6.308887] (patchworkpp) StdoutLine: {'line': b'-- Could NOT find MPFR (missing: MPFR_INCLUDES MPFR_LIBRARIES MPFR_VERSION_OK) (Required is at least version "1.0.0")\n'}
+[6.314952] (patchworkpp) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") \n'}
+[6.344221] (patchworkpp) StdoutLine: {'line': b'-- Could NOT find FFTW (missing: FFTW_INCLUDES FFTW_LIBRARIES) \n'}
+[6.360093] (patchworkpp) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/unsupported/test/CMakeLists.txt:293 (find_package):\n'}
+[6.360215] (patchworkpp) StderrLine: {'line': b'  Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake\n'}
+[6.360284] (patchworkpp) StderrLine: {'line': b'  --help-policy CMP0146" for policy details.  Use the cmake_policy command to\n'}
+[6.360344] (patchworkpp) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[6.360400] (patchworkpp) StderrLine: {'line': b'\n'}
+[6.360455] (patchworkpp) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.360509] (patchworkpp) StderrLine: {'line': b'\x1b[0m\n'}
+[6.363687] (patchworkpp) StderrLine: {'line': b'\x1b[0mCUDA_TOOLKIT_ROOT_DIR not found or specified\x1b[0m\n'}
+[6.375008] (patchworkpp) StdoutLine: {'line': b'-- Could NOT find CUDA (missing: CUDA_TOOLKIT_ROOT_DIR CUDA_NVCC_EXECUTABLE CUDA_INCLUDE_DIRS CUDA_CUDART_LIBRARY) (Required is at least version "7.0")\n'}
+[6.387271] (patchworkpp) StdoutLine: {'line': b'-- Found unsuitable Qt version "5.15.13" from /usr/bin/qmake\n'}
+[6.387467] (patchworkpp) StdoutLine: {'line': b'-- Qt4 not found, so disabling the mandelbrot and opengl demos\n'}
+[6.407044] (-) TimerEvent: {}
+[6.409799] (patchworkpp) StdoutLine: {'line': b'-- A version of Pastix has been found but pastix_nompi.h does not exist in the include directory. Because Eigen tests require a version without MPI, we disable the Pastix backend.\n'}
+[6.412918] (patchworkpp) StdoutLine: {'line': b'-- ************************************************************\n'}
+[6.413065] (patchworkpp) StdoutLine: {'line': b"-- ***    Eigen's unit tests configuration summary          ***\n"}
+[6.413174] (patchworkpp) StdoutLine: {'line': b'-- ************************************************************\n'}
+[6.413277] (patchworkpp) StdoutLine: {'line': b'-- \n'}
+[6.413380] (patchworkpp) StdoutLine: {'line': b'-- Build type:        Release\n'}
+[6.413484] (patchworkpp) StdoutLine: {'line': b'-- Build site:        serverSimca\n'}
+[6.413586] (patchworkpp) StdoutLine: {'line': b'-- Build string:      linux-6.14.0-36-generic-_-13.3.0-sse2-64bit\n'}
+[6.413806] (patchworkpp) StdoutLine: {'line': b'-- Enabled backends:  CHOLMOD,  UMFPACK,  KLU,  SuperLU,  SPQR,  Boost.Multiprecision, \n'}
+[6.413869] (patchworkpp) StdoutLine: {'line': b'-- Disabled backends: PaStiX,  METIS,  Qt4 support,  GoogleHash,  Adolc,  MPFR C++,  fftw,  OpenGL, \n'}
+[6.413928] (patchworkpp) StdoutLine: {'line': b'-- Default order:     Column-major\n'}
+[6.413985] (patchworkpp) StdoutLine: {'line': b'-- Maximal matrix/vector size: 320\n'}
+[6.414041] (patchworkpp) StdoutLine: {'line': b'-- SSE2:              Using architecture defaults\n'}
+[6.414097] (patchworkpp) StdoutLine: {'line': b'-- SSE3:              Using architecture defaults\n'}
+[6.414152] (patchworkpp) StdoutLine: {'line': b'-- SSSE3:             Using architecture defaults\n'}
+[6.414207] (patchworkpp) StdoutLine: {'line': b'-- SSE4.1:            Using architecture defaults\n'}
+[6.414271] (patchworkpp) StdoutLine: {'line': b'-- SSE4.2:            Using architecture defaults\n'}
+[6.414331] (patchworkpp) StdoutLine: {'line': b'-- AVX:               Using architecture defaults\n'}
+[6.414389] (patchworkpp) StdoutLine: {'line': b'-- AVX2:              Using architecture defaults\n'}
+[6.414446] (patchworkpp) StdoutLine: {'line': b'-- FMA:               Using architecture defaults\n'}
+[6.414506] (patchworkpp) StdoutLine: {'line': b'-- AVX512:            Using architecture defaults\n'}
+[6.414566] (patchworkpp) StdoutLine: {'line': b'-- AVX512DQ:          Using architecture defaults\n'}
+[6.414637] (patchworkpp) StdoutLine: {'line': b'-- Altivec:           Using architecture defaults\n'}
+[6.414695] (patchworkpp) StdoutLine: {'line': b'-- VSX:               Using architecture defaults\n'}
+[6.414750] (patchworkpp) StdoutLine: {'line': b'-- MIPS MSA:          Using architecture defaults\n'}
+[6.414949] (patchworkpp) StdoutLine: {'line': b'-- ARM NEON:          Using architecture defaults\n'}
+[6.415048] (patchworkpp) StdoutLine: {'line': b'-- ARMv8 NEON:        Using architecture defaults\n'}
+[6.415151] (patchworkpp) StdoutLine: {'line': b'-- S390X ZVECTOR:     Using architecture defaults\n'}
+[6.415249] (patchworkpp) StdoutLine: {'line': b'-- C++11:             OFF\n'}
+[6.415345] (patchworkpp) StdoutLine: {'line': b'-- SYCL:              OFF\n'}
+[6.415447] (patchworkpp) StdoutLine: {'line': b'-- CUDA:              OFF\n'}
+[6.415553] (patchworkpp) StdoutLine: {'line': b'-- HIP:               OFF\n'}
+[6.415652] (patchworkpp) StdoutLine: {'line': b'-- \n'}
+[6.415716] (patchworkpp) StdoutLine: {'line': b'CXX:               /usr/bin/c++\n'}
+[6.415774] (patchworkpp) StdoutLine: {'line': b' CXX_VERSION:       c++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\n'}
+[6.415831] (patchworkpp) StdoutLine: {'line': b' CXX_FLAGS:           -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Wc++11-extensions -Wdouble-promotion -Wshadow -Wno-psabi -Wno-variadic-macros -Wno-long-long -fno-check-new -fno-common -fstrict-aliasing -ansi\n'}
+[6.415891] (patchworkpp) StdoutLine: {'line': b' Sparse lib flags:   ;/usr/lib/x86_64-linux-gnu/libcholmod.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libcamd.so;/usr/lib/x86_64-linux-gnu/libccolamd.so;eigen_blas;eigen_lapack;/usr/lib/x86_64-linux-gnu/libumfpack.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libcholmod.so;eigen_blas;/usr/lib/x86_64-linux-gnu/libklu.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libbtf.so;eigen_blas;/usr/lib/x86_64-linux-gnu/libsuperlu.so;eigen_blas;/usr/lib/x86_64-linux-gnu/libspqr.so;/usr/lib/x86_64-linux-gnu/libcholmod.so;/usr/lib/x86_64-linux-gnu/libcholmod.so;/usr/lib/x86_64-linux-gnu/libamd.so;/usr/lib/x86_64-linux-gnu/libcolamd.so;/usr/lib/x86_64-linux-gnu/libcamd.so;/usr/lib/x86_64-linux-gnu/libccolamd.so;eigen_lapack;eigen_blas\n'}
+[6.415959] (patchworkpp) StdoutLine: {'line': b'\n'}
+[6.416017] (patchworkpp) StdoutLine: {'line': b'-- ************************************************************\n'}
+[6.416077] (patchworkpp) StdoutLine: {'line': b'-- \n'}
+[6.416135] (patchworkpp) StdoutLine: {'line': b'-- Configured Eigen 3.4.0\n'}
+[6.416192] (patchworkpp) StdoutLine: {'line': b'-- \n'}
+[6.416247] (patchworkpp) StdoutLine: {'line': b'-- Available targets (use: make TARGET):\n'}
+[6.416303] (patchworkpp) StdoutLine: {'line': b'-- ---------+--------------------------------------------------------------\n'}
+[6.416358] (patchworkpp) StdoutLine: {'line': b'-- Target   |   Description\n'}
+[6.416413] (patchworkpp) StdoutLine: {'line': b'-- ---------+--------------------------------------------------------------\n'}
+[6.416469] (patchworkpp) StdoutLine: {'line': b'-- install  | Install Eigen. Headers will be installed to:\n'}
+[6.416525] (patchworkpp) StdoutLine: {'line': b'--          |     <CMAKE_INSTALL_PREFIX>/<INCLUDE_INSTALL_DIR>\n'}
+[6.416581] (patchworkpp) StdoutLine: {'line': b'--          |   Using the following values:\n'}
+[6.416658] (patchworkpp) StdoutLine: {'line': b'--          |     CMAKE_INSTALL_PREFIX: /home/insia/lidar_ws/install/patchworkpp\n'}
+[6.416717] (patchworkpp) StdoutLine: {'line': b'--          |     INCLUDE_INSTALL_DIR:  include/eigen3\n'}
+[6.416772] (patchworkpp) StdoutLine: {'line': b'--          |   Change the install location of Eigen headers using:\n'}
+[6.416826] (patchworkpp) StdoutLine: {'line': b'--          |     cmake . -DCMAKE_INSTALL_PREFIX=yourprefix\n'}
+[6.416880] (patchworkpp) StdoutLine: {'line': b'--          |   Or:\n'}
+[6.416935] (patchworkpp) StdoutLine: {'line': b'--          |     cmake . -DINCLUDE_INSTALL_DIR=yourdir\n'}
+[6.416991] (patchworkpp) StdoutLine: {'line': b'-- doc      | Generate the API documentation, requires Doxygen & LaTeX\n'}
+[6.417046] (patchworkpp) StdoutLine: {'line': b'-- check    | Build and run the unit-tests. Read this page:\n'}
+[6.417101] (patchworkpp) StdoutLine: {'line': b'--          |   http://eigen.tuxfamily.org/index.php?title=Tests\n'}
+[6.417156] (patchworkpp) StdoutLine: {'line': b'-- blas     | Build BLAS library (not the same thing as Eigen)\n'}
+[6.417211] (patchworkpp) StdoutLine: {'line': b'-- uninstall| Remove files installed by the install target\n'}
+[6.417266] (patchworkpp) StdoutLine: {'line': b'-- ---------+--------------------------------------------------------------\n'}
+[6.417321] (patchworkpp) StdoutLine: {'line': b'-- \n'}
+[6.418288] (patchworkpp) StderrLine: {'line': b'\x1b[0mParent project name: patchworkpp\x1b[0m\n'}
+[6.422880] (patchworkpp) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[6.507154] (-) TimerEvent: {}
+[6.582788] (patchworkpp) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[6.607263] (-) TimerEvent: {}
+[6.707489] (-) TimerEvent: {}
+[6.708435] (patchworkpp) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[6.759713] (patchworkpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[6.779885] (patchworkpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[6.802239] (patchworkpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.807581] (-) TimerEvent: {}
+[6.826892] (patchworkpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.907703] (-) TimerEvent: {}
+[6.929255] (patchworkpp) StdoutLine: {'line': b'-- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[6.991812] (patchworkpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[6.996879] (patchworkpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.007795] (-) TimerEvent: {}
+[7.098494] (patchworkpp) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[7.107902] (-) TimerEvent: {}
+[7.117252] (patchworkpp) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[7.142117] (patchworkpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.208010] (-) TimerEvent: {}
+[7.227583] (patchworkpp) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.11 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[7.273701] (patchworkpp) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[7.300748] (patchworkpp) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[7.308106] (-) TimerEvent: {}
+[7.408282] (-) TimerEvent: {}
+[7.493476] (patchworkpp) StdoutLine: {'line': b'-- Configuring done (7.3s)\n'}
+[7.508464] (-) TimerEvent: {}
+[7.608651] (-) TimerEvent: {}
+[7.708872] (-) TimerEvent: {}
+[7.809098] (-) TimerEvent: {}
+[7.909324] (-) TimerEvent: {}
+[8.009550] (-) TimerEvent: {}
+[8.109767] (-) TimerEvent: {}
+[8.209990] (-) TimerEvent: {}
+[8.310219] (-) TimerEvent: {}
+[8.410443] (-) TimerEvent: {}
+[8.510670] (-) TimerEvent: {}
+[8.610890] (-) TimerEvent: {}
+[8.711115] (-) TimerEvent: {}
+[8.718922] (patchworkpp) StdoutLine: {'line': b'-- Generating done (1.1s)\n'}
+[8.811230] (-) TimerEvent: {}
+[8.911453] (-) TimerEvent: {}
+[9.011678] (-) TimerEvent: {}
+[9.067765] (patchworkpp) StdoutLine: {'line': b'-- Build files have been written to: /home/insia/lidar_ws/build/patchworkpp\n'}
+[9.111896] (-) TimerEvent: {}
+[9.112164] (patchworkpp) CommandEnded: {'returncode': 0}
+[9.112965] (patchworkpp) JobProgress: {'identifier': 'patchworkpp', 'progress': 'build'}
+[9.113845] (patchworkpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/insia/lidar_ws/build/patchworkpp', '--', '-j8', '-l8'], 'cwd': '/home/insia/lidar_ws/build/patchworkpp', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'insia', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/insia/lidar_ws/install/patchworkpp/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/insia', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3001', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/insia/lidar_ws/install:/home/insia/mutt_ws/Simulador_Gazebo/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'insia', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'insia', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/insia/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/insia/.local/bin:/home/insia/.local/bin', 'SESSION_MANAGER': 'local/serverSimca:@/tmp/.ICE-unix/2933,unix/serverSimca:/tmp/.ICE-unix/2933', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/71e0d73e_0763_466d_8ecd_ff5939eb4db7', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.113', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '4', 'AMENT_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/insia/lidar_ws/build/patchworkpp', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/insia/lidar_ws/build/lidar_cone_filter:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:/home/insia/mutt_ws/Simulador_Gazebo/build/mutt_robot:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy'}), 'shell': False}
+[9.212017] (-) TimerEvent: {}
+[9.304186] (patchworkpp) StdoutLine: {'line': b'[  0%] \x1b[32mBuilding CXX object CMakeFiles/patchworkpp_node.dir/rclcpp_components/node_main_patchworkpp_node.cpp.o\x1b[0m\n'}
+[9.304336] (patchworkpp) StdoutLine: {'line': b'[  0%] \x1b[32mBuilding CXX object patchworkpp_cpp/patchworkpp/CMakeFiles/ground_seg_cores.dir/src/patchworkpp.cpp.o\x1b[0m\n'}
+[9.312129] (-) TimerEvent: {}
+[9.412363] (-) TimerEvent: {}
+[9.512599] (-) TimerEvent: {}
+[9.612846] (-) TimerEvent: {}
+[9.713086] (-) TimerEvent: {}
+[9.813331] (-) TimerEvent: {}
+[9.913575] (-) TimerEvent: {}
+[10.013807] (-) TimerEvent: {}
+[10.114050] (-) TimerEvent: {}
+[10.214288] (-) TimerEvent: {}
+[10.314530] (-) TimerEvent: {}
+[10.414749] (-) TimerEvent: {}
+[10.514991] (-) TimerEvent: {}
+[10.615235] (-) TimerEvent: {}
+[10.715471] (-) TimerEvent: {}
+[10.815692] (-) TimerEvent: {}
+[10.915933] (-) TimerEvent: {}
+[11.016145] (-) TimerEvent: {}
+[11.116389] (-) TimerEvent: {}
+[11.216641] (-) TimerEvent: {}
+[11.316860] (-) TimerEvent: {}
+[11.417107] (-) TimerEvent: {}
+[11.517346] (-) TimerEvent: {}
+[11.617591] (-) TimerEvent: {}
+[11.717819] (-) TimerEvent: {}
+[11.818068] (-) TimerEvent: {}
+[11.918314] (-) TimerEvent: {}
+[12.018558] (-) TimerEvent: {}
+[12.118795] (-) TimerEvent: {}
+[12.219052] (-) TimerEvent: {}
+[12.303591] (patchworkpp) StdoutLine: {'line': b'[  0%] \x1b[32m\x1b[1mLinking CXX executable patchworkpp_node\x1b[0m\n'}
+[12.319171] (-) TimerEvent: {}
+[12.419404] (-) TimerEvent: {}
+[12.422361] (patchworkpp) StdoutLine: {'line': b'[  0%] Built target patchworkpp_node\n'}
+[12.519535] (-) TimerEvent: {}
+[12.619785] (-) TimerEvent: {}
+[12.720025] (-) TimerEvent: {}
+[12.820284] (-) TimerEvent: {}
+[12.920535] (-) TimerEvent: {}
+[13.020802] (-) TimerEvent: {}
+[13.121052] (-) TimerEvent: {}
+[13.221290] (-) TimerEvent: {}
+[13.321538] (-) TimerEvent: {}
+[13.421775] (-) TimerEvent: {}
+[13.522027] (-) TimerEvent: {}
+[13.622287] (-) TimerEvent: {}
+[13.722541] (-) TimerEvent: {}
+[13.822818] (-) TimerEvent: {}
+[13.923098] (-) TimerEvent: {}
+[14.023332] (-) TimerEvent: {}
+[14.123567] (-) TimerEvent: {}
+[14.223795] (-) TimerEvent: {}
+[14.324031] (-) TimerEvent: {}
+[14.424265] (-) TimerEvent: {}
+[14.524503] (-) TimerEvent: {}
+[14.624764] (-) TimerEvent: {}
+[14.725002] (-) TimerEvent: {}
+[14.825242] (-) TimerEvent: {}
+[14.925480] (-) TimerEvent: {}
+[15.025686] (-) TimerEvent: {}
+[15.125924] (-) TimerEvent: {}
+[15.226164] (-) TimerEvent: {}
+[15.326399] (-) TimerEvent: {}
+[15.426645] (-) TimerEvent: {}
+[15.526888] (-) TimerEvent: {}
+[15.627126] (-) TimerEvent: {}
+[15.727372] (-) TimerEvent: {}
+[15.827627] (-) TimerEvent: {}
+[15.927835] (-) TimerEvent: {}
+[16.028071] (-) TimerEvent: {}
+[16.128309] (-) TimerEvent: {}
+[16.228546] (-) TimerEvent: {}
+[16.328811] (-) TimerEvent: {}
+[16.429047] (-) TimerEvent: {}
+[16.529294] (-) TimerEvent: {}
+[16.629533] (-) TimerEvent: {}
+[16.729754] (-) TimerEvent: {}
+[16.829991] (-) TimerEvent: {}
+[16.930230] (-) TimerEvent: {}
+[17.030463] (-) TimerEvent: {}
+[17.130699] (-) TimerEvent: {}
+[17.230938] (-) TimerEvent: {}
+[17.331171] (-) TimerEvent: {}
+[17.431409] (-) TimerEvent: {}
+[17.531649] (-) TimerEvent: {}
+[17.631879] (-) TimerEvent: {}
+[17.732117] (-) TimerEvent: {}
+[17.832347] (-) TimerEvent: {}
+[17.932582] (-) TimerEvent: {}
+[18.032797] (-) TimerEvent: {}
+[18.133026] (-) TimerEvent: {}
+[18.233257] (-) TimerEvent: {}
+[18.333487] (-) TimerEvent: {}
+[18.433719] (-) TimerEvent: {}
+[18.533953] (-) TimerEvent: {}
+[18.634189] (-) TimerEvent: {}
+[18.734425] (-) TimerEvent: {}
+[18.834661] (-) TimerEvent: {}
+[18.934865] (-) TimerEvent: {}
+[19.035100] (-) TimerEvent: {}
+[19.135342] (-) TimerEvent: {}
+[19.235546] (-) TimerEvent: {}
+[19.335800] (-) TimerEvent: {}
+[19.436041] (-) TimerEvent: {}
+[19.536280] (-) TimerEvent: {}
+[19.636522] (-) TimerEvent: {}
+[19.736732] (-) TimerEvent: {}
+[19.836958] (-) TimerEvent: {}
+[19.937187] (-) TimerEvent: {}
+[20.037425] (-) TimerEvent: {}
+[20.137667] (-) TimerEvent: {}
+[20.237902] (-) TimerEvent: {}
+[20.338136] (-) TimerEvent: {}
+[20.438369] (-) TimerEvent: {}
+[20.538620] (-) TimerEvent: {}
+[20.638864] (-) TimerEvent: {}
+[20.739100] (-) TimerEvent: {}
+[20.839339] (-) TimerEvent: {}
+[20.939574] (-) TimerEvent: {}
+[21.039816] (-) TimerEvent: {}
+[21.140056] (-) TimerEvent: {}
+[21.240293] (-) TimerEvent: {}
+[21.340533] (-) TimerEvent: {}
+[21.391509] (patchworkpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX static library libground_seg_cores.a\x1b[0m\n'}
+[21.427905] (patchworkpp) StdoutLine: {'line': b'[100%] Built target ground_seg_cores\n'}
+[21.440691] (-) TimerEvent: {}
+[21.449909] (patchworkpp) StdoutLine: {'line': b'[100%] \x1b[32mBuilding CXX object CMakeFiles/gseg_component.dir/src/GroundSegmentationServer.cpp.o\x1b[0m\n'}
+[21.540811] (-) TimerEvent: {}
+[21.641045] (-) TimerEvent: {}
+[21.741283] (-) TimerEvent: {}
+[21.841514] (-) TimerEvent: {}
+[21.941750] (-) TimerEvent: {}
+[22.041986] (-) TimerEvent: {}
+[22.142224] (-) TimerEvent: {}
+[22.242459] (-) TimerEvent: {}
+[22.342688] (-) TimerEvent: {}
+[22.442921] (-) TimerEvent: {}
+[22.543156] (-) TimerEvent: {}
+[22.643395] (-) TimerEvent: {}
+[22.743644] (-) TimerEvent: {}
+[22.843879] (-) TimerEvent: {}
+[22.944115] (-) TimerEvent: {}
+[23.044353] (-) TimerEvent: {}
+[23.144581] (-) TimerEvent: {}
+[23.244825] (-) TimerEvent: {}
+[23.345067] (-) TimerEvent: {}
+[23.445308] (-) TimerEvent: {}
+[23.545544] (-) TimerEvent: {}
+[23.645798] (-) TimerEvent: {}
+[23.746032] (-) TimerEvent: {}
+[23.846269] (-) TimerEvent: {}
+[23.946505] (-) TimerEvent: {}
+[24.046754] (-) TimerEvent: {}
+[24.146995] (-) TimerEvent: {}
+[24.247233] (-) TimerEvent: {}
+[24.347471] (-) TimerEvent: {}
+[24.447714] (-) TimerEvent: {}
+[24.547953] (-) TimerEvent: {}
+[24.648198] (-) TimerEvent: {}
+[24.748437] (-) TimerEvent: {}
+[24.848676] (-) TimerEvent: {}
+[24.948913] (-) TimerEvent: {}
+[25.049155] (-) TimerEvent: {}
+[25.149396] (-) TimerEvent: {}
+[25.249646] (-) TimerEvent: {}
+[25.349884] (-) TimerEvent: {}
+[25.450120] (-) TimerEvent: {}
+[25.550361] (-) TimerEvent: {}
+[25.650619] (-) TimerEvent: {}
+[25.750887] (-) TimerEvent: {}
+[25.851128] (-) TimerEvent: {}
+[25.951370] (-) TimerEvent: {}
+[26.051627] (-) TimerEvent: {}
+[26.151864] (-) TimerEvent: {}
+[26.252096] (-) TimerEvent: {}
+[26.352333] (-) TimerEvent: {}
+[26.452566] (-) TimerEvent: {}
+[26.552815] (-) TimerEvent: {}
+[26.653051] (-) TimerEvent: {}
+[26.754246] (-) TimerEvent: {}
+[26.854481] (-) TimerEvent: {}
+[26.954722] (-) TimerEvent: {}
+[27.054928] (-) TimerEvent: {}
+[27.155158] (-) TimerEvent: {}
+[27.255363] (-) TimerEvent: {}
+[27.355597] (-) TimerEvent: {}
+[27.455847] (-) TimerEvent: {}
+[27.556076] (-) TimerEvent: {}
+[27.656308] (-) TimerEvent: {}
+[27.756539] (-) TimerEvent: {}
+[27.856790] (-) TimerEvent: {}
+[27.957026] (-) TimerEvent: {}
+[28.057262] (-) TimerEvent: {}
+[28.157495] (-) TimerEvent: {}
+[28.257680] (-) TimerEvent: {}
+[28.357916] (-) TimerEvent: {}
+[28.458117] (-) TimerEvent: {}
+[28.558359] (-) TimerEvent: {}
+[28.658594] (-) TimerEvent: {}
+[28.758806] (-) TimerEvent: {}
+[28.859038] (-) TimerEvent: {}
+[28.959275] (-) TimerEvent: {}
+[29.059514] (-) TimerEvent: {}
+[29.159768] (-) TimerEvent: {}
+[29.260011] (-) TimerEvent: {}
+[29.360243] (-) TimerEvent: {}
+[29.460478] (-) TimerEvent: {}
+[29.560713] (-) TimerEvent: {}
+[29.660956] (-) TimerEvent: {}
+[29.761195] (-) TimerEvent: {}
+[29.861432] (-) TimerEvent: {}
+[29.961675] (-) TimerEvent: {}
+[30.061920] (-) TimerEvent: {}
+[30.162157] (-) TimerEvent: {}
+[30.262393] (-) TimerEvent: {}
+[30.362640] (-) TimerEvent: {}
+[30.462844] (-) TimerEvent: {}
+[30.563082] (-) TimerEvent: {}
+[30.663314] (-) TimerEvent: {}
+[30.763548] (-) TimerEvent: {}
+[30.863806] (-) TimerEvent: {}
+[30.964046] (-) TimerEvent: {}
+[31.064283] (-) TimerEvent: {}
+[31.164496] (-) TimerEvent: {}
+[31.264786] (-) TimerEvent: {}
+[31.365034] (-) TimerEvent: {}
+[31.465276] (-) TimerEvent: {}
+[31.565517] (-) TimerEvent: {}
+[31.665761] (-) TimerEvent: {}
+[31.765993] (-) TimerEvent: {}
+[31.866227] (-) TimerEvent: {}
+[31.966467] (-) TimerEvent: {}
+[32.066702] (-) TimerEvent: {}
+[32.166939] (-) TimerEvent: {}
+[32.267183] (-) TimerEvent: {}
+[32.367423] (-) TimerEvent: {}
+[32.467659] (-) TimerEvent: {}
+[32.567861] (-) TimerEvent: {}
+[32.668092] (-) TimerEvent: {}
+[32.768322] (-) TimerEvent: {}
+[32.868561] (-) TimerEvent: {}
+[32.968807] (-) TimerEvent: {}
+[33.069044] (-) TimerEvent: {}
+[33.169276] (-) TimerEvent: {}
+[33.269505] (-) TimerEvent: {}
+[33.369748] (-) TimerEvent: {}
+[33.469979] (-) TimerEvent: {}
+[33.570213] (-) TimerEvent: {}
+[33.670448] (-) TimerEvent: {}
+[33.770676] (-) TimerEvent: {}
+[33.870919] (-) TimerEvent: {}
+[33.971158] (-) TimerEvent: {}
+[34.071393] (-) TimerEvent: {}
+[34.171633] (-) TimerEvent: {}
+[34.271837] (-) TimerEvent: {}
+[34.372058] (-) TimerEvent: {}
+[34.472287] (-) TimerEvent: {}
+[34.572514] (-) TimerEvent: {}
+[34.672689] (-) TimerEvent: {}
+[34.772913] (-) TimerEvent: {}
+[34.873145] (-) TimerEvent: {}
+[34.973379] (-) TimerEvent: {}
+[35.073617] (-) TimerEvent: {}
+[35.173849] (-) TimerEvent: {}
+[35.274080] (-) TimerEvent: {}
+[35.374308] (-) TimerEvent: {}
+[35.474541] (-) TimerEvent: {}
+[35.574749] (-) TimerEvent: {}
+[35.674980] (-) TimerEvent: {}
+[35.714990] (patchworkpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libgseg_component.so\x1b[0m\n'}
+[35.775092] (-) TimerEvent: {}
+[35.875324] (-) TimerEvent: {}
+[35.886206] (patchworkpp) StdoutLine: {'line': b'[100%] Built target gseg_component\n'}
+[35.898052] (patchworkpp) CommandEnded: {'returncode': 0}
+[35.909175] (patchworkpp) JobProgress: {'identifier': 'patchworkpp', 'progress': 'install'}
+[35.919056] (patchworkpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/insia/lidar_ws/build/patchworkpp'], 'cwd': '/home/insia/lidar_ws/build/patchworkpp', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'insia', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/insia/lidar_ws/install/patchworkpp/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/insia', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3001', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/insia/lidar_ws/install:/home/insia/mutt_ws/Simulador_Gazebo/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'insia', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'insia', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/insia/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/insia/.local/bin:/home/insia/.local/bin', 'SESSION_MANAGER': 'local/serverSimca:@/tmp/.ICE-unix/2933,unix/serverSimca:/tmp/.ICE-unix/2933', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/71e0d73e_0763_466d_8ecd_ff5939eb4db7', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.113', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '4', 'AMENT_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/insia/lidar_ws/build/patchworkpp', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/insia/lidar_ws/build/lidar_cone_filter:/home/insia/lidar_ws/install/lidar_cone_filter/lib/python3.12/site-packages:/home/insia/mutt_ws/Simulador_Gazebo/build/mutt_robot:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/insia/lidar_ws/install/patchworkpp:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/insia/lidar_ws/install/lidar_cone_filter:/home/insia/mutt_ws/Simulador_Gazebo/install/mutt_robot:/opt/ros/jazzy'}), 'shell': False}
+[35.927323] (patchworkpp) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[35.927590] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/include\n'}
+[35.927739] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/include/patchwork\n'}
+[35.927894] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/include/patchwork/patchworkpp.h\n'}
+[35.928059] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/libground_seg_cores.a\n'}
+[35.928370] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppConfig.cmake\n'}
+[35.928487] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppConfig-release.cmake\n'}
+[35.928578] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppTargets.cmake\n'}
+[35.928763] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/cmake/patchworkpp/patchworkppTargets-release.cmake\n'}
+[35.928893] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/patchworkpp/patchworkpp_node\n'}
+[35.929420] (patchworkpp) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/insia/lidar_ws/install/patchworkpp/lib/patchworkpp/patchworkpp_node" to ""\n'}
+[35.929507] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/lib/libgseg_component.so\n'}
+[35.931154] (patchworkpp) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/insia/lidar_ws/install/patchworkpp/lib/libgseg_component.so" to ""\n'}
+[35.931274] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//launch\n'}
+[35.931357] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//launch/patchworkpp.launch.py\n'}
+[35.931437] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//rviz\n'}
+[35.931513] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp//rviz/patchworkpp.rviz\n'}
+[35.931691] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/package_run_dependencies/patchworkpp\n'}
+[35.931868] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/parent_prefix_path/patchworkpp\n'}
+[35.932044] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/ament_prefix_path.sh\n'}
+[35.932211] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/ament_prefix_path.dsv\n'}
+[35.932350] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/path.sh\n'}
+[35.932490] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/environment/path.dsv\n'}
+[35.932608] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.bash\n'}
+[35.932769] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.sh\n'}
+[35.932907] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.zsh\n'}
+[35.933017] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/local_setup.dsv\n'}
+[35.933152] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/package.dsv\n'}
+[35.933327] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/packages/patchworkpp\n'}
+[35.933532] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/ament_index/resource_index/rclcpp_components/patchworkpp\n'}
+[35.933706] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/cmake/patchworkppConfig.cmake\n'}
+[35.933820] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/cmake/patchworkppConfig-version.cmake\n'}
+[35.933958] (patchworkpp) StdoutLine: {'line': b'-- Installing: /home/insia/lidar_ws/install/patchworkpp/share/patchworkpp/package.xml\n'}
+[35.935542] (patchworkpp) CommandEnded: {'returncode': 0}
+[35.948887] (patchworkpp) JobEnded: {'identifier': 'patchworkpp', 'rc': 0}
+[35.949720] (-) EventReactorShutdown: {}

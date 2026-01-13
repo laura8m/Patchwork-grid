@@ -1,0 +1,127 @@
+{
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"ei_add_test",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/cmake/EigenTesting.cmake",
+			"/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/test/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 326,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 210,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 214,
+				"parent" : 1
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "cholmod_support_11::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "cholmod_support_12::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "cholmod_support_13::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "cholmod_support_14::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "cholmod_support_21::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "cholmod_support_22::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "cholmod_support_23::@75e1563cc3333299b915"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "cholmod_support_24::@75e1563cc3333299b915"
+		}
+	],
+	"id" : "cholmod_support::@75e1563cc3333299b915",
+	"name" : "cholmod_support",
+	"paths" : 
+	{
+		"build" : "_deps/eigen-build/test",
+		"source" : "/home/insia/lidar_ws/build/patchworkpp/_deps/eigen-src/test"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

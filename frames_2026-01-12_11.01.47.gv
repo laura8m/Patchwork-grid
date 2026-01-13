@@ -1,0 +1,8 @@
+digraph G {
+"zed2i_left_camera_frame" -> "zed2i_imu_link"[label=" Broadcaster: default_authority\nAverage rate: 41.103\nBuffer length: 9.999\nMost recent transform: 1712321475.049537\nOldest transform: 1712321465.050221\n"];
+"map" -> "lexus3/gps"[label=" Broadcaster: default_authority\nAverage rate: 2.019\nBuffer length: 9.908\nMost recent transform: 1712321474.932033\nOldest transform: 1712321465.024332\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1768212107.9087572"[ shape=plaintext ] ;
+}->"map";
+}

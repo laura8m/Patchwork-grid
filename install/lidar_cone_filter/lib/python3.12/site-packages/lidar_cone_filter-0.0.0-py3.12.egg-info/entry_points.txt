@@ -1,0 +1,2 @@
+[console_scripts]
+cone_filter_node = lidar_cone_filter.cone_filter_node:main
